@@ -1,0 +1,5 @@
+/T01_evidence
+*.csv
+*.txt
+fRobot*.md
+*sha256
